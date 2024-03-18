@@ -1,0 +1,1 @@
+Use in place of the built-in FIRST aggregation.  This aggregation is identical to FIRST except that it changes the column binding data type to DECIMAL, although you can change it to something else after.
