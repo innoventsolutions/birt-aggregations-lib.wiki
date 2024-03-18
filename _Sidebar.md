@@ -2,7 +2,7 @@
 
 [Usage Guide](UsageGuide)
   * Aggregate Functions
-    * [Decimal Average](Decimal Average)
-    * [Decimal First](Decimal First)
+    * [DecimalAverage](Decimal Average)
+    * [DecimalFirst](Decimal First)
 
 [DeveloperNotes](DeveloperNotes)
