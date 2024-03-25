@@ -10,7 +10,7 @@ For BIRT 2.5.1 and later the update URL is.  Full update instructions at [Instal
  http://innoventsolutions.github.io/2.5.1
 ```
 
-This plugin is not supported for versions earlier than 2.5.2.
+This plugin is not supported for versions earlier than 2.5.1.
 
 When deploying to a ReportEngine you need to be move the plugin jar files to the
 plugins directory of your Report Engine.
