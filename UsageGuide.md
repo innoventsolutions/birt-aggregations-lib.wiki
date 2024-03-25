@@ -1,7 +1,7 @@
 # Organization #
 <table>
 <tr>
-<td width='50%' valign='top'>
+<td colspan="2" width='50%' valign='top'>
 <h2>Aggregates</h2>
 Aggregate functions are performed across a collection of rows.
 Aggregate extensions show up in the Aggregate Builder and behave like the built-in BIRT Aggregates (e.g. Count, Sum...)
@@ -10,6 +10,8 @@ Custom aggregates support all of the grouping and filtering options that the sta
 
 The birt-aggregations-lib project adds a set of aggregations to use in place of the built-in aggregations to avoid the tiny errors that can be produced by floating-point calculations.
 <br/>
+</tr><tr>
+<td width='50%' valign='top'>
 <table>
 	<tr>
 		<th>Built-In Aggregate</th>
