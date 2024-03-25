@@ -96,7 +96,7 @@ The birt-aggregations-lib project adds a set of aggregations to use in place of 
 
 
 </td>
-<td width='50%'><img src='http://innoventsolutions.github.io/images/birt-functions-lib/AggregationBuilder.png' /></td>
+<td width='50%'><img src='http://innoventsolutions.github.io/images/birt-aggregations-lib/AggregationBuilder.png' /></td>
 </tr>
 </table>
 
