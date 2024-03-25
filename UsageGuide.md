@@ -1,4 +1,3 @@
-# Organization #
 <table>
 <tr>
 <td colspan="2" width='50%' valign='top'>
